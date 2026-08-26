@@ -6,6 +6,8 @@ R-MANTRA treats each article, chapter or other research output as a project with
 
 > **Project status:** public v0.2 foundation. It is suitable for personal workflow trials and transparent demos. It is not yet an authenticated multi-user system, a native DOCX/LaTeX editor, or a system of record for confidential peer review.
 
+> **Next milestone:** v0.3 Submission Readiness Pilot. Review the [product requirements](docs/V0.3_PRODUCT_REQUIREMENTS.md) and [acceptance-criteria backlog](docs/V0.3_BACKLOG.md). Feature implementation will be split into focused issues after this product-definition gate is reviewed.
+
 The Community edition is free for everyone. It does **not** require a `.edu` address, institutional affiliation or account.
 
 ## Why this project exists
